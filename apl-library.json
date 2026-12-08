@@ -1,0 +1,20 @@
+{
+  "name": "brightdata_sdk",
+  "package": "brightdata-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة brightdata_sdk — مكتبة brightdata للغة APL للغة APL",
+  "description": "مكتبة brightdata للغة APL. كلمات عربية للغة APL تلف حزمة brightdata.",
+  "entry": "brightdata_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "brightdata-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "brightdata_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-brightdata_sdk"
+}
